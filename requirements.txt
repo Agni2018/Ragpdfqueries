@@ -1,0 +1,12 @@
+streamlit
+sentence-transformers
+langchain
+langchain-classic
+langchain-community
+langchain-huggingface
+langchain-text-splitters
+unstructured
+unstructured[pdf]
+langchain-unstructured
+langchain-chroma
+langchain-ollama
